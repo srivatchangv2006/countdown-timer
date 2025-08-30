@@ -1,0 +1,78 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f5f5f5;
+  margin: 20px;
+}
+
+.App {
+  max-width: 400px;
+  margin: 0 auto;
+  background: white;
+  padding: 20px;
+  border: 1px solid #ddd;
+}
+
+.app-title {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.time-setter {
+  margin-bottom: 20px;
+}
+
+.time-inputs {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.time-input-group input {
+  width: 100%;
+  padding: 5px;
+  border: 1px solid #ccc;
+}
+
+.set-time-btn {
+  width: 100%;
+  padding: 10px;
+  background: #007bff;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+.timer {
+  background: #f9f9f9;
+  padding: 20px;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.time-display {
+  font-size: 2rem;
+  font-family: monospace;
+  margin-bottom: 10px;
+}
+
+.control-buttons {
+  display: flex;
+  gap: 10px;
+}
+
+.control-btn {
+  padding: 8px 16px;
+  border: none;
+  color: white;
+  cursor: pointer;
+}
+
+.start-btn { background: #28a745; }
+.stop-btn { background: #dc3545; }
+.reset-btn { background: #6c757d; }
+
+.control-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
